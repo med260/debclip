@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=DebClip
+Comment=Clipboard History Manager
+Exec=/usr/bin/debclip show
+Icon=edit-paste-symbolic
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=clipboard;history;paste;

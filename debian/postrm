@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+case "$1" in
+    remove|purge)
+        systemctl --user disable debclip-daemon.service || true
+        systemctl --user stop debclip-daemon.service || true
+        ;;
+esac

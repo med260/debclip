@@ -1,0 +1,4 @@
+usr/bin/debclip
+usr/share/applications/debclip.desktop
+usr/lib/systemd/user/debclip-daemon.service
+etc/xdg/autostart/debclip-daemon-autostart.desktop

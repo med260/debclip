@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=DebClip Daemon
+Comment=Start DebClip clipboard history daemon
+Exec=/usr/bin/debclip daemon
+Terminal=false
+Type=Application
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
+X-KDE-autostart-after=panel
+NoDisplay=true

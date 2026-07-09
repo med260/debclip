@@ -1,0 +1,16 @@
+Source: debclip
+Section: utils
+Priority: optional
+Maintainer: Mohamed Salah <med260@gmail.com>
+Build-Depends: debhelper-compat (= 13), rustc, cargo, libgtk-4-dev, pkg-config
+Standards-Version: 4.6.2
+Homepage: https://github.com/med260/debclip
+
+Package: debclip
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}, xclip, xdotool
+Recommends: xbindkeys
+Description: Windows-style clipboard history manager for Linux (X11/Wayland)
+ DebClip is a clipboard history manager for Linux that remembers everything
+ you copy. Press Super+V to browse, search, and paste from your clipboard
+ history. Supports text and images on both X11 and Wayland.

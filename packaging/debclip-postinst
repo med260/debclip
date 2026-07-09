@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+
+echo "DebClip installed!"
+echo ""
+echo "After logging in, run:"
+echo "  debclip setup"
+echo "  systemctl --user enable --now debclip-daemon"
+echo ""
+echo "Press Super+V to open clipboard history."

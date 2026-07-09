@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_build:
+	cargo build --release --locked
+
+override_dh_auto_test:
+	cargo test --locked
+
+override_dh_auto_install:
+	install -Dm755 target/release/debclip debian/debclip/usr/bin/debclip
+	install -Dm644 debian/debclip.desktop debian/debclip/usr/share/applications/debclip.desktop
+	install -Dm644 debian/debclip-daemon.service debian/debclip/usr/lib/systemd/user/debclip-daemon.service
+	install -Dm644 debian/debclip-daemon-autostart.desktop debian/debclip/etc/xdg/autostart/debclip-daemon-autostart.desktop

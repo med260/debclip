@@ -1,0 +1,13 @@
+[Unit]
+Description=DebClip Clipboard History Daemon
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/debclip daemon
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

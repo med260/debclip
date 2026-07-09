@@ -1,0 +1,17 @@
+#!/bin/bash
+set -e
+
+case "$1" in
+    configure)
+        echo "╔══════════════════════════════════════════════════╗"
+        echo "║               DebClip Setup                      ║"
+        echo "╠══════════════════════════════════════════════════╣"
+        echo "║ After logging in, run these commands:            ║"
+        echo "║                                                  ║"
+        echo "║   debclip setup                                  ║"
+        echo "║   systemctl --user enable --now debclip-daemon   ║"
+        echo "║                                                  ║"
+        echo "║ Then press Super+V to open clipboard history.    ║"
+        echo "╚══════════════════════════════════════════════════╝"
+        ;;
+esac

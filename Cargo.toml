@@ -1,0 +1,69 @@
+[package]
+name = "debclip"
+version = "2.0.0"
+edition = "2021"
+description = "Windows-style clipboard history manager for Linux (X11/Wayland)"
+authors = ["DebClip Contributors"]
+
+[package.metadata.deb]
+maintainer = "DebClip Contributors <maintainers@debclip.com>"
+copyright = "2024, DebClip Contributors <maintainers@debclip.com>"
+license-file = ["LICENSE"]
+depends = "$auto"
+extended-description = """\
+DebClip is a clipboard history manager for Linux that remembers everything \
+you copy. Press Super+V to browse, search, and paste from your clipboard \
+history. Supports text and images on both X11 and Wayland.
+"""
+section = "utils"
+priority = "optional"
+assets = [
+    ["target/release/debclip", "usr/bin/", "755"],
+    ["packaging/debclip.desktop", "usr/share/applications/", "644"],
+    ["packaging/debclip-daemon.service", "usr/lib/systemd/user/", "644"],
+    ["packaging/debclip-daemon-autostart.desktop", "/etc/xdg/autostart/", "644"],
+]
+
+[dependencies]
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+
+# Database
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+# Serialization (config)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Hashing for content dedup
+sha2 = "0.10"
+hex = "0.4"
+
+# GTK4 for the popup UI
+gtk4 = "0.11"
+
+# Logging
+log = "0.4"
+env_logger = "0.10"
+
+# Error handling
+anyhow = "1"
+thiserror = "1"
+
+# Date/time for display
+chrono = "0.4"
+
+# X11 clipboard (direct protocol access for zero-latency read)
+x11rb = { version = "0.13", features = ["allow-unsafe-code"] }
+
+# Threading / concurrency
+crossbeam-channel = "0.5"
+
+# For fs path operations
+dirs = "5"
+
+# Signal handling
+signal-hook = "0.3"
+
+# Systemd integration
+sd-notify = "0.3"
