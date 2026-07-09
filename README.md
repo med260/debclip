@@ -16,6 +16,25 @@ Windows-style clipboard history manager for Linux. Press **Super+V** to browse, 
 - **Systemd daemon** — runs in the background, monitors clipboard changes
 - **X11 & Wayland** — works on both
 
+---
+
+## Why DebClip?
+
+The closest Linux equivalent to **Windows Win+V** — lightweight, zero-config, Super+V just works.
+
+| Feature | **DebClip** | **CopyQ** | **GPaste** | **Pano** |
+|---|---|---|---|---|
+| **Super+V out of the box** | ✅ Built-in, zero config | ⚠️ Manual setup required | ❌ GNOME extension only | ✅ |
+| **Works on any desktop** | ✅ GNOME/KDE/XFCE/i3/Sway | ✅ | ❌ GNOME only | ❌ GNOME 46+ only |
+| **Opens at cursor position** | ✅ Like Windows Win+V | ✅ | ❌ | ✅ |
+| **Systemd background service** | ✅ Proper daemon | ❌ Shell autostart | ❌ GNOME extension | ❌ GNOME extension |
+| **Package size** | **1.7 MB** | ~15 MB | ~5 MB | Flatpak (~200 MB) |
+| **Language / Speed** | Rust – compiled, fast | C++ – compiled | C – compiled | JS – interpreted |
+| **Delete entries** | ✅ Button + keyboard | ✅ | ✅ | ❌ |
+| **Pin items** | ✅ | ✅ | ❌ | ❌ |
+| **DE independent** | ✅ (no DE lock-in) | ✅ | ❌ GNOME-centric | ❌ GNOME-centric |
+| **Install method** | .deb / cargo / source | apt | apt | Flatpak |
+
 ## Installation
 
 ### Option 1: Debian/Ubuntu (.deb)
