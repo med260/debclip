@@ -2,7 +2,7 @@
 
 Windows-style clipboard history manager for Linux. Press **Super+V** to browse, search, and paste from your clipboard history.
 
-![DebClip screenshot](./screenshot.png)
+![DebClip demo](./screenshot.gif)
 
 ---
 
